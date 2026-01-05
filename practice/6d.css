@@ -1,0 +1,16 @@
+.a{
+  margin-top: 0px;
+  margin-bottom: 10px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 60px;
+}
+.b{
+   text-align: center;
+   line-break: normal;
+}
+.x{
+   text-align: center;
+  color: gray;
+  text-decoration: underline;
+}

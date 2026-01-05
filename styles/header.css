@@ -1,0 +1,128 @@
+.header{
+  height: 25px;
+  display: flex;
+  flex-direction: row ;
+  justify-content: space-between;
+  padding-top: 15px ;
+  padding-bottom: 20px;
+  position: fixed;
+  top:0px;
+  left: 0px;
+  right: 0px;
+  z-index: 100;
+  background-color: white;
+  border-bottom-width:1px ;
+  border-bottom-style: solid ;
+  border-bottom-color: rgb(236, 232, 232);
+  margin-bottom: 0px;
+}
+
+.left-section{
+  align-items: center;
+ 
+  display: flex;
+}
+.middle-section{
+  flex: 1;
+  display: flex;
+  align-items: center;
+  margin-left: 70px;
+  margin-right: 35px;
+  max-width: 500px;
+}
+.right-section{
+  margin-right: 24px;
+  width: 180px;
+   display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.ic{
+  height: 20px;
+  width: 30px;
+  margin-left: 24px;
+  margin-right: 20px;
+}
+.ix{
+ height: 20px;
+  width: 110px;
+}
+.search-icon{
+padding-left: 2px;
+ height:25px;
+ width: 30px;
+ margin-top: 4px;
+ background-color: rgb(240, 240, 240);
+ border-width: 1px;
+ margin-right: 8px;
+ margin-left: -1px; 
+ position: relative;
+}
+.voice-icon{
+ height:40px;
+ width: 40px;
+ border:none;
+ margin-left: 10px;
+ border-radius: 20px;
+}
+
+.search-bar::placeholder{
+  font-family: Arial;
+  font-size: 16px;
+  padding-left: 12px;
+}
+.search-bar{
+  flex:1;
+  height: 34px;
+  border-style: solid;
+  border-color: grey;
+  border-radius: 3px;
+  box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.05);
+  width: 0;
+}
+.video-icon{
+  height: 24px;
+  
+}
+.app{
+  height: 24px;
+ 
+}
+.bell{
+   height: 24px;
+  
+}
+.my-channel-profile{
+  height: 32px;
+  border-radius: 16px;
+}
+.notification-icon-container{
+  position: relative;
+}
+/* .notification-count{
+
+position: absolute;
+top:0;
+right: 0;
+background-color: red;
+color: white;
+font-size: 12px;
+padding-left: 4px;
+padding-right: 4px;
+padding-top: 2px;
+padding-bottom: 2px;
+} */
+ .search-icon .tooltip{
+  position: absolute;
+  background-color: rgb(27, 25, 25);
+  color: white;
+  padding-top:4px;
+  padding-bottom: 4px;
+  padding-left: 8px ;
+  padding-right: 8px ;
+  border-radius: 2px;
+  font-size: 12px;
+  bottom: -30px;
+ }
